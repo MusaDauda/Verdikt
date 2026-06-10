@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="vk" x1="0%" y1="8%" x2="100%" y2="92%">
+      <stop offset="0%" stop-color="#9F8AF0"/>
+      <stop offset="100%" stop-color="#6E56CF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dark rounded square background (helps visibility on light tab bars) -->
+  <rect x="0" y="0" width="32" height="32" rx="7" fill="#0F1117"/>
+
+  <!-- VERDIKT geometric V (exact match to the in-app Sigil) -->
+  <!-- Thicker stroke for excellent legibility at 16px and 32px -->
+  <path 
+    d="M7.5 7.8 L16 21.8 L24.5 7.8" 
+    fill="none" 
+    stroke="url(#vk)" 
+    stroke-width="5" 
+    stroke-linecap="square" 
+    stroke-linejoin="miter" 
+  />
+
+  <!-- Signature bottom "verdict" dot -->
+  <circle cx="16" cy="23.2" r="2.9" fill="#6E56CF"/>
+</svg>
