@@ -35,6 +35,11 @@ hardhat/*.log
 **/*secret*.*
 **/.env*
 
+# Allow example/template env files (these contain no real secrets and are safe to commit)
+!.env.example
+!.env.*.example
+!hardhat/.env.example
+
 # --- Design docs / Agentic guides / Planning (explicitly excluded per project rules) ---
 guidelines/
 plans/
